@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Kisan Call Centre AI Assistant",
+  "description": "A production-ready agricultural helpdesk providing offline retrieval and online AI-powered guidance for Indian farmers in English, Hindi, and Telugu.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
